@@ -1,0 +1,113 @@
+{
+ "detector": {
+  "seeds": [
+   {
+    "seed": 7,
+    "found": 7,
+    "planted": 7,
+    "hours_to_find": [
+     2.0,
+     4.0,
+     3.0,
+     2.0,
+     9.0,
+     2.0,
+     4.0
+    ],
+    "extra_alerts": 0,
+    "false_alarms_in_41_quiet_days": 0
+   },
+   {
+    "seed": 14,
+    "found": 7,
+    "planted": 7,
+    "hours_to_find": [
+     2.0,
+     5.0,
+     4.0,
+     2.0,
+     12.0,
+     2.0,
+     5.0
+    ],
+    "extra_alerts": 0,
+    "false_alarms_in_41_quiet_days": 0
+   },
+   {
+    "seed": 21,
+    "found": 7,
+    "planted": 7,
+    "hours_to_find": [
+     2.0,
+     6.0,
+     3.0,
+     2.0,
+     7.0,
+     2.0,
+     5.0
+    ],
+    "extra_alerts": 0,
+    "false_alarms_in_41_quiet_days": 0
+   },
+   {
+    "seed": 22,
+    "found": 7,
+    "planted": 7,
+    "hours_to_find": [
+     3.0,
+     6.0,
+     3.0,
+     2.0,
+     7.0,
+     2.0,
+     5.0
+    ],
+    "extra_alerts": 0,
+    "false_alarms_in_41_quiet_days": 0
+   },
+   {
+    "seed": 23,
+    "found": 7,
+    "planted": 7,
+    "hours_to_find": [
+     2.0,
+     5.0,
+     4.0,
+     2.0,
+     9.0,
+     2.0,
+     4.0
+    ],
+    "extra_alerts": 0,
+    "false_alarms_in_41_quiet_days": 0
+   }
+  ],
+  "without_holiday_list": {
+   "seed": 7,
+   "found": 5,
+   "planted": 7,
+   "hours_to_find": [
+    4.0,
+    3.0,
+    4.0,
+    2.0,
+    4.0
+   ],
+   "extra_alerts": 120
+  }
+ },
+ "causes": {
+  "rules": [
+   {
+    "right_change": 4,
+    "right_kind": 7,
+    "of": 7,
+    "wrong": [
+     "payments: C-104, bug",
+     "stockout: C-108, stockout",
+     "viral: C-109, demand"
+    ]
+   }
+  ]
+ }
+}

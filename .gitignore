@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# Built by `python -m app.cli demo`
+data/
+# Every reply of an eval run. The summary next to it is committed.
+evals/runs/

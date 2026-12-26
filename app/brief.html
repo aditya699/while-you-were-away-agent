@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>While you were away</title>
+<style>
+:root { --ink: #1d2320; --soft: #66706a; --line: #dfe3df; --card: #fff; --page: #f3f5f2;
+  --bad: #b3361e; --good: #17734a; --got: #1f4fbf; --zone: #f6d9a6; }
+@media (prefers-color-scheme: dark) { :root { --ink: #e9ece9; --soft: #a2aca5; --line: #343b37;
+  --card: #1d2220; --page: #141816; --bad: #ff917a; --good: #6fd3a3; --got: #8fb0ff; --zone: #5a4418; } }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, sans-serif;
+  max-width: 760px; margin: auto; padding: 40px 16px 64px; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.02em; }
+h2 { font-size: 20px; line-height: 1.25; }
+h3 { font-size: 17px; margin-bottom: 8px; }
+.meta, .key, .source, .top { color: var(--soft); font-size: 14px; }
+.facts { display: flex; flex-wrap: wrap; gap: 12px 36px; margin: 20px 0 28px; }
+.facts b { display: block; font-size: 24px; font-variant-numeric: tabular-nums; }
+article, section { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 20px; margin-bottom: 16px; }
+article > p { margin-top: 10px; }
+header { display: flex; justify-content: space-between; gap: 16px; }
+header strong { font-size: 22px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bad { color: var(--bad); } .good { color: var(--good); }
+.tag { border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; margin-right: 6px; }
+.open { border-color: var(--bad); color: var(--bad); }
+svg { display: block; width: 100%; margin-top: 14px; border-bottom: 1px solid var(--line); }
+polyline { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.got { stroke: var(--got); } .usual { stroke: var(--soft); stroke-dasharray: 4 4; }
+.zone { fill: var(--zone); opacity: .6; }
+.source { border-top: 1px solid var(--line); padding-top: 10px; }
+ul { padding-left: 20px; }
+</style>
+<p class="top">{{company}} · {{period}}</p>
+<h1>While you were away</h1>
+<div class="facts">
+<div><b>{{sales}}</b>sales, {{change}} against expected</div>
+<div><b>{{count}}</b>things to know</div>
+<div><b>{{going}}</b>still going on</div>
+</div>
+{{cards}}
+{{calm}}
+<p class="top">Causes by {{by}}. Money is measured against expected sales, after refunds. A cause is
+the best explanation found, not proof.</p>
+</html>

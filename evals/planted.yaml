@@ -1,0 +1,79 @@
+# The answer key: what was really done to the fake data. The agent never sees this file.
+# `multiply` changes behaviour. `recorded_sessions` only breaks the counting, not the customers.
+
+incidents:
+  - id: payments
+    start: 2026-12-14 14:00
+    end: 2026-12-15 20:00
+    where: {channel: App}
+    metric: payment_failure
+    multiply: {failure: 9}
+    change: C-103
+    kind: bug
+  - id: stockout
+    start: 2026-12-16 09:00
+    end: 2026-12-18 12:00
+    where: {region: West, product: Headphones}
+    metric: conversion
+    multiply: {conversion: 0.25}
+    change: C-106
+    kind: stockout
+  - id: campaign
+    start: 2026-12-17 00:00
+    end: 2026-12-19 16:00
+    where: {channel: Paid social}
+    metric: sessions
+    multiply: {sessions: 0.35}
+    change: C-107
+    kind: campaign
+  - id: viral
+    start: 2026-12-19 18:00
+    end: 2026-12-21 23:00
+    where: {product: Kitchen, channel: Organic}
+    metric: sessions
+    multiply: {sessions: 2.3}
+    change: null
+    kind: demand
+  - id: price
+    start: 2026-12-20 10:00
+    end: 2026-12-21 09:00
+    where: {region: Northeast, product: Laptops}
+    metric: order_value
+    multiply: {order_value: 0.4, conversion: 1.5}
+    change: C-111
+    kind: price
+  - id: tracking
+    start: 2026-12-22 11:00
+    end: 2026-12-23 10:00
+    where: {region: Midwest}
+    metric: sessions
+    multiply: {recorded_sessions: 0.4}
+    change: C-113
+    kind: tracking
+  - id: refunds
+    start: 2026-12-23 08:00
+    end: null            # still going on when you come back
+    where: {product: Toys}
+    metric: refund_rate
+    multiply: {refund: 3.5}
+    change: C-115
+    kind: quality
+
+# The change log every team writes to, in their own words. Many entries did nothing.
+changes:
+  - [C-101, 2026-12-12 10:00, Web, "Footer links reordered on the help pages."]
+  - [C-102, 2026-12-14 09:30, Marketing, "Weekly newsletter sent, usual audience and size."]
+  - [C-103, 2026-12-14 13:45, Mobile, "Release 8.4.0 live for iOS and Android. New wallet SDK, faster start-up."]
+  - [C-104, 2026-12-14 14:10, Web, "Search page: larger product photos for all visitors on desktop."]
+  - [C-105, 2026-12-15 19:30, Mobile, "Release 8.4.1 live. Rolls the wallet SDK back to the previous version."]
+  - [C-106, 2026-12-16 08:40, Warehouse, "Reno: audio shelf empty after the morning wave, inbound truck delayed to Friday."]
+  - [C-107, 2026-12-16 23:50, Growth, "Meta and TikTok ad sets hit the monthly cap and stopped. Finance to approve more on Monday."]
+  - [C-108, 2026-12-16 09:15, Warehouse, "Newark: extra weekend shift added for gift wrapping."]
+  - [C-109, 2026-12-19 17:30, Web, "New banner for cookware on the Canadian test site. Not visible to US shoppers."]
+  - [C-110, 2026-12-20 09:00, Data, "Nightly backup moved from 2 am to 3 am."]
+  - [C-111, 2026-12-20 09:50, Pricing, "Uploaded price file v212 for notebooks, NY and Boston price zone."]
+  - [C-112, 2026-12-21 09:05, Pricing, "Price file v212 withdrawn, v211 is live again."]
+  - [C-113, 2026-12-22 10:45, Web, "Consent banner v3 switched on for visitors from IL, OH, MI and the states around them."]
+  - [C-114, 2026-12-22 11:30, Growth, "Paid search bids raised 2% as planned."]
+  - [C-115, 2026-12-23 07:30, Marketplace ops, "First deliveries of the Robo-Pup second batch (new supplier) reached customers."]
+  - [C-116, 2026-12-24 12:00, Support, "Holiday opening hours are live on the contact page."]
